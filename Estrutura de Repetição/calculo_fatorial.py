@@ -1,0 +1,10 @@
+def fatorial(n):
+    fatorial = 1
+    for i in range(n, 1, -1):
+        fatorial *= i
+    return fatorial
+    
+n = int(input())
+resultado = fatorial(n)
+print(resultado)
+        
